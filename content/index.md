@@ -9,7 +9,7 @@ description: "Graphics Systems Engineer at AMD. Work in GPU systems, hardware ac
 <p class="eyebrow">GPU SYSTEMS · DIGITAL DESIGN · VERIFICATION</p>
 <h1>Conrad Fernandez<span>GPU systems and<br>hardware acceleration.</span></h1>
 <p class="hero-description">I'm a Graphics Systems Engineer at AMD, working on GPU systems and verification. I studied computer engineering at Queen's University. Outside work I build processors and accelerators to understand how they behave.</p>
-<div class="portfolio-actions"><a class="button primary" href="#zero-to-npu">Zero to NPU <span aria-hidden="true">↓</span></a><a class="button" href="https://github.com/conboy">GitHub ↗</a><a class="text-link" href="https://www.linkedin.com/in/conrad-fernandez">LinkedIn ↗</a></div>
+<div class="portfolio-actions"><a class="button primary" href="#zero-to-npu">Zero to NPU <span aria-hidden="true">↓</span></a><a class="button" href="https://github.com/conboy">GitHub ↗</a><a class="text-link" href="https://www.linkedin.com/in/conrad-fernandez">LinkedIn ↗</a><a class="text-link" href="https://www.instagram.com/conboy.dev/">Instagram ↗</a><a class="text-link" href="https://x.com/conboydev">X ↗</a></div>
 </section>
 
 <div class="evidence-strip" aria-label="Experience and recognition"><div><strong>AMD</strong><span>Graphics Systems Engineering</span></div><div><strong>Best Overall Project</strong><span>AMD Intern Innovation Showcase · DeepDebug</span></div><div><strong>2nd nationally</strong><span>Programming · Canadian Engineering Competition 2025</span></div></div>

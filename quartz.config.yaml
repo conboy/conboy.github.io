@@ -124,6 +124,9 @@ plugins:
     options:
       enableSiteMap: true
       enableRSS: true
+      # Generated tag and folder pages have no text and take the build time as their
+      # date, so without this they fill the whole feed.
+      includeEmptyFiles: false
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
@@ -218,6 +221,9 @@ plugins:
       links:
         GitHub: https://github.com/conboy
         LinkedIn: https://www.linkedin.com/in/conrad-fernandez
+        Instagram: https://www.instagram.com/conboy.dev/
+        X: https://x.com/conboydev
+        RSS: https://conboy.dev/index.xml
         Email: mailto:conjamalex@gmail.com
     layout:
       position: footer
